@@ -1,3 +1,25 @@
+## User Registration 
+
+1. Endpoint **https://admin.lighthousechurch.in/wp-json/inpursuit/v1/register**
+> **Headers required**
+1. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. username
+2. password 
+3. email
+#### `NOTE: All parameters are required` 
+***
+
+
+## How to create application password ?
+
+1. Endpoint
+**https://admin.lighthousechurch.in/wp-admin/admin-ajax.php?action=auth_with_flutter&ukey=your_base64encoded_username&pkey=your_base64encoded_password**
+2. Response will contain a key called _**new_password**_ . Save its value
+3. Now, in order to make any http requests use **_your_username_** and _**new_password**_ **`( generated using the application password )`** for **authorization**
+
+***
+
 ## How to add a new member ?
 
 1. Endpoint **https://admin.lighthousechurch.in/wp-json/wp/v2/inpursuit-members**
