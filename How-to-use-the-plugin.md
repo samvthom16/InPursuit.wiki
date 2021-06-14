@@ -58,3 +58,17 @@
 > **Now simply POST THE REQUEST**
 
 ***
+
+### Pagination Endpoint :
+
+#### For Members
+**https://admin.lighthousechurch.in/wp-json/wp/v2/inpursuit-members/?page=page_number&per_page=total_posts_per_page**
+
+#### For Events
+**https://admin.lighthousechurch.in/wp-json/wp/v2/inpursuit-events/?page=page_number&per_page=total_posts_per_page**
+
+#### `NOTE:`
+1. **page**     : Current page number
+2. **per_page** : Total number of records to return in one request, specified as an integer from 1 to 100.
+
+**Reference : https://developer.wordpress.org/rest-api/using-the-rest-api/pagination/#pagination-parameters**
