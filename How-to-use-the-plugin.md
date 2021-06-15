@@ -20,6 +20,17 @@
 
 ***
 
+## How to upload image ?
+1. Endpoint **https://admin.lighthousechurch.in/wp-json/wp/v2/media/**
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_
+2. Content-Disposition: attachment; filename="filename.jpeg" **`(Allowed Image types: .jpg, .jpeg, .png, .gif, .ico)`**
+> **Body Parameters**
+1. file: _**file_path**_
+> **Now simply POST THE REQUEST**
+
+***
+
 ## How to add a new member ?
 
 1. Endpoint **https://admin.lighthousechurch.in/wp-json/wp/v2/inpursuit-members**
@@ -37,6 +48,7 @@
 7. location
 8. email
 9. phone 
+10. featured_media: uploaded_image_id
 
 > **Now simply POST THE REQUEST**
 
@@ -53,7 +65,8 @@
 1. title: event_name
 2. status: publish[by default its draft]
 3. event_type
-7. location
+4. location
+5. featured_media: uploaded_image_id
 
 > **Now simply POST THE REQUEST**
 
