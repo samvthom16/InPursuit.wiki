@@ -48,7 +48,9 @@
 7. location
 8. email
 9. phone 
-10. featured_media: uploaded_image_id
+10. special_events[birthday]: YYYY-MM-DD
+11. special_events[wedding]: YYYY-MM-DD
+12. featured_media: uploaded_image_id
 
 > **Now simply POST THE REQUEST**
 
