@@ -51,6 +51,10 @@
 10. special_events[birthday]: YYYY-MM-DD
 11. special_events[wedding]: YYYY-MM-DD
 12. featured_media: uploaded_image_id
+13. attended: true/false
+14. event_id
+
+#### `NOTE: attended field will be updated only if the event_id is provided` 
 
 > **Now simply POST THE REQUEST**
 
