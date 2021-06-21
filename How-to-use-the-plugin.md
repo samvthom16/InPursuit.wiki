@@ -70,7 +70,7 @@
 > **Body Parameters**
 1. title: event_name
 2. status: publish[by default its draft]
-3. event_type
+3. inpursuit-event-type
 4. location
 5. featured_media: uploaded_image_id
 
