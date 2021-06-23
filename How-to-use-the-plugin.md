@@ -60,6 +60,21 @@
 
 ***
 
+## How to create a new comment ?
+
+1. Endpoint **https://admin.lighthousechurch.in/wp-json/inpursuit/v1/comments**
+
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. comment
+2. post: member_id
+
+> **Now simply POST THE REQUEST**
+
+***
+
 ## How to add a new event ?
 
 1. Endpoint **https://admin.lighthousechurch.in/wp-json/wp/v2/inpursuit-events**
