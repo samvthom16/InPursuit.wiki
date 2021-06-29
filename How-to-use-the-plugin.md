@@ -101,6 +101,11 @@
 > **Now simply POST THE REQUEST**
 
 ***
+### Settings Endpoint :
+
+**https://admin.lighthousechurch.in/wp-json/inpursuit/v1/settings**
+
+***
 
 ### Pagination Endpoint :
 
