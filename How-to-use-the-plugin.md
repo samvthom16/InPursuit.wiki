@@ -75,6 +75,15 @@
 
 ***
 
+## How to get member history ?
+
+1. Endpoint **https://admin.lighthousechurch.in/wp-json/inpursuit/v1/history/member_id**
+#### `NOTE: In order to get specific history-type check for **type** in the response` 
+
+`Available Types: event, comment`
+
+***
+
 ## How to add a new event ?
 
 1. Endpoint **https://admin.lighthousechurch.in/wp-json/wp/v2/inpursuit-events**
@@ -100,6 +109,9 @@
 
 #### For Events
 **https://admin.lighthousechurch.in/wp-json/wp/v2/inpursuit-events/?page=page_number&per_page=total_posts_per_page**
+
+#### For Comments
+**https://admin.lighthousechurch.in/wp-json/inpursuit/v1/comments/?page=page_number&per_page=total_posts_per_page**
 
 #### `NOTE:`
 1. **page**     : Current page number
