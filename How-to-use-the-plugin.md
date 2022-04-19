@@ -20,6 +20,31 @@
 
 ***
 
+## Secure Login with OTP
+1. Endpoint to generate otp **https://admin.lighthousechurch.in/wp-json/inpursuit/v1/verify/**
+
+> **Headers required**
+1. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. email_address: _**base64encoded(email_address)**_
+2. email_otp: _**base64encoded(email_otp)**_
+
+> **Now simply send POST REQUEST**
+
+***
+
+2. Endpoint for receiving user data along with application password **https://admin.lighthousechurch.in/wp-json/inpursuit/v1/authentication/**
+> **Headers required**
+1. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. email_address: _**base64encoded(email_address)**_
+
+> **Now simply send POST REQUEST**
+
+#### `NOTE: All parameters are required` 
+
+***
+
 ## How to upload image ?
 1. Endpoint **https://admin.lighthousechurch.in/wp-json/wp/v2/media/**
 > **Headers required**
