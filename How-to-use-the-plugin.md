@@ -39,9 +39,9 @@
 > **Body Parameters**
 1. email_address: _**base64encoded(email_address)**_
 
-> **Now simply send POST REQUEST**
-
 #### `NOTE: All parameters are required` 
+
+> **Now simply send POST REQUEST**
 
 ***
 
@@ -52,7 +52,8 @@
 2. Content-Disposition: attachment; filename="filename.jpeg" **`(Allowed Image types: .jpg, .jpeg, .png, .gif, .ico)`**
 > **Body Parameters**
 1. file: _**file_path**_
-> **Now simply POST THE REQUEST**
+
+> **Now simply send POST REQUEST**
 
 ***
 
@@ -76,12 +77,25 @@
 10. special_events[birthday]: YYYY-MM-DD
 11. special_events[wedding]: YYYY-MM-DD
 12. featured_media: uploaded_image_id
-13. attended: true/false
-14. event_id
 
-#### `NOTE: attended field will be updated only if the event_id is provided` 
+> **Now simply send POST REQUEST**
 
-> **Now simply POST THE REQUEST**
+***
+
+## How to update member attendance ?
+1. Endpoint Get single member **https://admin.lighthousechurch.in/wp-json/wp/v2/inpursuit-members/member_id**
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. event_id
+2. attended: 0/1
+
+#### `NOTE: ` 
+1. All parameters are required
+2. attended field will be updated only if the event_id is provided
+
+> **Now simply send POST REQUEST**
 
 ***
 
@@ -96,7 +110,7 @@
 1. comment
 2. post: member_id
 
-> **Now simply POST THE REQUEST**
+> **Now simply send POST REQUEST**
 
 ***
 
@@ -123,12 +137,17 @@
 4. location
 5. featured_media: uploaded_image_id
 
-> **Now simply POST THE REQUEST**
+> **Now simply send POST REQUEST**
 
 ***
 ### Settings Endpoint :
 
 **https://admin.lighthousechurch.in/wp-json/inpursuit/v1/settings**
+
+***
+
+### Users Endpoint:
+1. Get single member **https://admin.lighthousechurch.in/wp-json/wp/v2/inpursuit-members/member_id**
 
 ***
 
